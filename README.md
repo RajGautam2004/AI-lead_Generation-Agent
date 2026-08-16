@@ -6,7 +6,7 @@ This is an AI-powered lead generation and cold email outreach MVP. It supports c
 
 ## 2. Features
 
-- 
+- Campaign management
 - Lead CSV upload
 - Public email extraction from websites
 - AI lead scoring and qualification
